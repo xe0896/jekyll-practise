@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?><feed xmlns="http://www.w3.org/2005/Atom" ><generator uri="https://jekyllrb.com/" version="4.4.1">Jekyll</generator><link href="http://localhost:4000/feed.xml" rel="self" type="application/atom+xml" /><link href="http://localhost:4000/" rel="alternate" type="text/html" /><updated>2025-09-17T16:23:35+01:00</updated><id>http://localhost:4000/feed.xml</id><title type="html">xe</title><entry><title type="html">Yes</title><link href="http://localhost:4000/2025/09/17/test.html" rel="alternate" type="text/html" title="Yes" /><published>2025-09-17T00:00:00+01:00</published><updated>2025-09-17T00:00:00+01:00</updated><id>http://localhost:4000/2025/09/17/test</id><content type="html" xml:base="http://localhost:4000/2025/09/17/test.html"><![CDATA[<p>Flexbox is a method provided by CSS to easily create layouts for stuff like navigation bars or text blocks, and all depends on our display being <code class="language-plaintext highlighter-rouge">display: flex</code>.</p>
+
+<p>Each element that has a display of <code class="language-plaintext highlighter-rouge">flex</code> will have a invisible axis, the main axis and the cross axis where the main axis is the x-axis and cross axis is the y-axis:
+![[Pasted image 20250917143737.png]]</p>
+
+<p>Our items will be along these axis and can be manipulated by using <code class="language-plaintext highlighter-rouge">justify-content</code> for the main axis and <code class="language-plaintext highlighter-rouge">align-items</code> for the cross axis:</p>
+
+<p><code class="language-plaintext highlighter-rouge">justify-content</code> has many values it can take:</p>
+
+<p>|     Attribute     |                                             Explaination                                             |
+| :—————: | :————————————————————————————————–: |
+|   <code class="language-plaintext highlighter-rouge">flex-start</code>    |                             Align items from the start of the main axis                              |
+|    <code class="language-plaintext highlighter-rouge">flex-end</code>     |                              Align items from the end of the main axis                               |
+|     <code class="language-plaintext highlighter-rouge">center</code>      |                              Align items on the center of the main axis                              |
+| <code class="language-plaintext highlighter-rouge">space-inbetween</code> | Distributes items evenly on the main axis, with the first item on the start and last item at the end |
+|  <code class="language-plaintext highlighter-rouge">space-around</code>   |                          Distributes items with even space in between them                           |
+|  <code class="language-plaintext highlighter-rouge">space-evenly</code>   |                         Distributes items with even space between each other                         |
+<code class="language-plaintext highlighter-rouge">align-items</code> has <em>some</em> values that <code class="language-plaintext highlighter-rouge">justify-content</code> can take, and the reason why it is only a few is because <code class="language-plaintext highlighter-rouge">align-items</code> is to align a single line of items and we can’t make them have a value like <code class="language-plaintext highlighter-rouge">space-inbetween</code> because they are a single group, it should not be used to distribute empty space, if we wanted to do that then we should use <code class="language-plaintext highlighter-rouge">align-content</code> instead where there will be multiple lines, we will focus on <code class="language-plaintext highlighter-rouge">align-items</code> first:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: center">Attribute</th>
+      <th style="text-align: center">Explaination</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">flex-start</code></td>
+      <td style="text-align: center">Align items from the start of the main axis</td>
+    </tr>
+    <tr>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">flex-end</code></td>
+      <td style="text-align: center">Align items from the end of the main axis</td>
+    </tr>
+    <tr>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">center</code></td>
+      <td style="text-align: center">Align items on the center of the main axis</td>
+    </tr>
+    <tr>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">space-inbetween</code></td>
+      <td style="text-align: center">Distributes items evenly on the main axis, with the first item on the start and last item at the end</td>
+    </tr>
+    <tr>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">space-around</code></td>
+      <td style="text-align: center">Distributes items with even space in between them</td>
+    </tr>
+    <tr>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">space-evenly</code></td>
+      <td style="text-align: center">Distributes items with even space between each other</td>
+    </tr>
+  </tbody>
+</table>]]></content><author><name></name></author><summary type="html"><![CDATA[Flexbox is a method provided by CSS to easily create layouts for stuff like navigation bars or text blocks, and all depends on our display being display: flex.]]></summary></entry><entry><title type="html">Welcome to Jekyll!</title><link href="http://localhost:4000/2025/09/16/test.html" rel="alternate" type="text/html" title="Welcome to Jekyll!" /><published>2025-09-16T00:00:00+01:00</published><updated>2025-09-16T00:00:00+01:00</updated><id>http://localhost:4000/2025/09/16/test</id><content type="html" xml:base="http://localhost:4000/2025/09/16/test.html"><![CDATA[<h2 id="installation">Installation</h2>
+
+<p>To use this program clone this repo using this command in the terminal:</p>
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">git</span><span class="w"> </span><span class="nx">clone</span><span class="w"> </span><span class="nx">https://github.com/xe0896/rest-service</span><span class="w">
+</span></code></pre></div></div>
+<p>Then go to the branch that actually has some cool stuff by doing:</p>
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">git</span><span class="w"> </span><span class="nx">checkout</span><span class="w"> </span><span class="nx">rest-react</span><span class="w">
+</span></code></pre></div></div>
+<p>To allow ourselves to use React, we must do the following to include the <code class="language-plaintext highlighter-rouge">node_modules</code> folder which has all the relevant React code, I have <code class="language-plaintext highlighter-rouge">.gitignore</code> the file since updates may occur</p>
+<div class="language-powershell highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="n">npm</span><span class="w"> </span><span class="nx">install</span><span class="w">
+</span></code></pre></div></div>
+
+<p>More dependencies may arise..</p>
+<h2 id="introduction">Introduction</h2>
+
+<p>This project is a subset of what I want to do for the main project, for now I just wanted to learn how to use React and Java together by using Maven and the best way to do this was to make this about something I enjoy in my free-time, Pokémon.</p>
+
+<p>The main idea is to import some information about the game Pokémon via a raw JSON file or maybe make some API calls to <a href="https://pokeapi.co/">PokeApi</a>, who knows. Then storing this information with the help of Spring and JPARepository to make an organized storage.</p>
+
+<p>The main reason for the choice of Pokémon was of course as mentioned before something I enjoy but it was also because of the vast items that Pokémon has to offer as well as some special Pokémon, like Mega-Evolutions and some Pokémon are in a particular group such as pseudo legendaries which can be considered when storing them in our database, these will be named soon before the implementations.</p>
+<h2 id="rest">Rest</h2>
+
+<p>Rest involves the backend stuff, initializing repositories, creating classes to hold data, initialize functions that will be called automatically given a request from frontend. Most of the hard part has been done by the <a href="https://start.spring.io/">Spring Initializr</a> which has allowed us to communicate with the frontend easily which will be discussed soon.</p>
+<h3 id="pokemon">Pokemon</h3>
+
+<p>Since we are using Java, it makes sense to store a singular Pokemon into one object, this means that we should ensure that we cover every attribute that a Pokemon may have, there are many attributes to consider some which are obvious but some which are still in contention, the following are in contention (within this project, not the main):</p>
+
+<ul class="task-list">
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" checked="checked" />Species</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Height</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Weight</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" checked="checked" />Catch rate</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Base stats</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" checked="checked" />Type defenses</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Evolution chart</li>
+  <li class="task-list-item"><input type="checkbox" class="task-list-item-checkbox" disabled="disabled" />Moves it could learn</li>
+</ul>
+
+<p>The main reasons why some aren’t being considered right now is because this project is just a subset of the main, this is just to lead me in to the basics to do some more advanced things later on.</p>
+
+<p>When we create our <code class="language-plaintext highlighter-rouge">Pokemon.java</code>, since this object is going to be the piece of data that we want, we must declare some few annotations here to tell Spring this, annotations are very helpful and will be used a lot throughout this project since they simply tell the compiler some information about a function or a class and can do things such as automatic calls, generated ID’s, mappings and much more.</p>
+
+<p>Since annotations are used everywhere here and could be annoying since we aren’t really implementing anything we are just doing <code class="language-plaintext highlighter-rouge">@xyz</code> and let the compiler and Spring do all the work, I will provide an explanation to every annotation used and to show that I understand them.</p>
+<div class="language-java highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nd">@Entity</span> 
+<span class="nd">@Table</span><span class="o">(</span><span class="n">name</span> <span class="o">=</span> <span class="s">"pokemon"</span><span class="o">)</span> 
+<span class="kd">public</span> <span class="kd">class</span> <span class="nc">Pokemon</span> <span class="o">{</span>
+</code></pre></div></div>
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">@Entity</code> tells the compiler that this object is a singular entity and shows that we want to map to it</li>
+  <li><code class="language-plaintext highlighter-rouge">@Table</code> names the table, this is defaulted to the classes name which is <code class="language-plaintext highlighter-rouge">Pokemon</code> so its not very useful in this example.</li>
+</ul>
+
+<p>Regarding the primary key of our object, initially I thought we could just use the ID’s given by the JSON when we do get round to importing our data since they probably will have it, but it will require some extra effort and possibly some auxiliary classes to do this so we can use the following:</p>
+<div class="language-java highlighter-rouge"><div class="highlight"><pre class="highlight"><code>	<span class="nd">@Id</span> 
+	<span class="nd">@GeneratedValue</span> 
+	<span class="kd">private</span> <span class="kt">long</span> <span class="no">ID</span><span class="o">;</span>
+</code></pre></div></div>
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">@Id</code> tells the compiler that this attribute is our primary key</li>
+  <li><code class="language-plaintext highlighter-rouge">@GeneratedValue</code> ensures uniqueness of our primary key, similar to <code class="language-plaintext highlighter-rouge">SERIAL</code> in SQL</li>
+</ul>
+
+<p>Now we have all the important stuff out of the way, all we need to do is actually create the attributes that Pokemon have (excluding setter and getter methods):</p>
+<div class="language-java highlighter-rouge"><div class="highlight"><pre class="highlight"><code>    <span class="kd">private</span> <span class="nc">String</span> <span class="n">name</span><span class="o">;</span>
+<span class="err"> </span> <span class="err"> </span> <span class="kd">private</span> <span class="nc">String</span><span class="o">[]</span> <span class="n">type</span><span class="o">;</span>
+<span class="err"> </span> <span class="err"> </span> 
+<span class="err"> </span> <span class="err"> </span> <span class="kd">public</span> <span class="nf">Pokemon</span><span class="o">(</span><span class="nc">String</span> <span class="n">name</span><span class="o">,</span> <span class="nc">String</span><span class="o">[]</span> <span class="n">type</span><span class="o">)</span> <span class="o">{</span>
+<span class="err"> </span> <span class="err"> </span> <span class="err"> </span> <span class="err"> </span> <span class="k">this</span><span class="o">.</span><span class="na">name</span> <span class="o">=</span> <span class="n">name</span><span class="o">;</span>
+<span class="err"> </span> <span class="err"> </span> <span class="err"> </span> <span class="err"> </span> <span class="k">this</span><span class="o">.</span><span class="na">type</span> <span class="o">=</span> <span class="n">type</span><span class="o">;</span>
+<span class="err"> </span> <span class="err"> </span> <span class="o">}</span>
+</code></pre></div></div>
+
+<h3 id="pokemon-repository">Pokemon Repository</h3>
+
+<p>Our repository will be from JPARepository which is a Spring Data Interface which has a lot of ready to use database operations meaning no SQL was written as this provides it for us <strong>(main project most likely will not rely on this tool)</strong>, since this is an interface we will create a new class that implements this interface and then just make another class that will handle the data by creating an object of this said interface so we can use the functions provided:</p>
+<div class="language-java highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kn">import</span> <span class="nn">org.springframework.data.jpa.repository.JpaRepository</span><span class="o">;</span>
+
+<span class="kd">public</span> <span class="kd">interface</span> <span class="nc">PokemonRepo</span> <span class="kd">extends</span> <span class="nc">JpaRepository</span><span class="o">&lt;</span><span class="nc">Pokemon</span><span class="o">,</span> <span class="nc">Long</span><span class="o">&gt;</span> <span class="o">{}</span>
+</code></pre></div></div>
+<p>The JPARepository takes in two generics, <code class="language-plaintext highlighter-rouge">&lt;Pokemon, Long</code>&gt; which can be seen as <code class="language-plaintext highlighter-rouge">&lt;Data we want, Primary key&gt;</code>.</p>
+
+<h3 id="pokemon-controller">Pokemon Controller</h3>
+
+<p>This is where the main backend of the code resides since this is the class that will manage the data and receive HTTP requests and handle them as well as send HTTP requests if we was to create/update some data. To specify this we use the following:</p>
+<div class="language-java highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nd">@RestController</span>
+<span class="nd">@RequestMapping</span><span class="o">(</span><span class="s">"/pokemon"</span><span class="o">)</span>
+</code></pre></div></div>
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">@RestController</code> tells the compiler that HTTP requests are handled here</li>
+  <li><code class="language-plaintext highlighter-rouge">@RequestMapping</code> initializes the lowest URL branch <code class="language-plaintext highlighter-rouge">/pokemon</code>, relevant to other annotations soon coming up such as <code class="language-plaintext highlighter-rouge">@GetMapping</code></li>
+</ul>
+
+<p>We first need to initialize our repository and our constructor:</p>
+<div class="language-java highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="kd">private</span> <span class="kd">final</span> <span class="nc">PokemonRepo</span> <span class="n">pokemonRepo</span><span class="o">;</span>
+<span class="kd">public</span> <span class="nf">PokemonController</span><span class="o">(</span><span class="nc">PokemonRepo</span> <span class="n">pokemonRepo</span><span class="o">)</span> <span class="o">{</span>
+	<span class="k">this</span><span class="o">.</span><span class="na">pokemonRepo</span> <span class="o">=</span> <span class="n">pokemonRepo</span><span class="o">;</span>
+<span class="o">}</span>
+</code></pre></div></div>
+<p>When making a controller for a database, these functionalities must be implemented: <strong>Get</strong>, <strong>Create</strong>, <strong>Update</strong> and <strong>Deletion</strong>.</p>
+
+<p>So the following functions will aim to do this, will be done in subsets since the implementation is very simple but the operations done in the backend and the reason for certain stuff can be a bit complicated if one is not familiar with HTTP requests</p>
+<h4 id="get">Get</h4>
+<div class="language-java highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nd">@GetMapping</span>
+<span class="kd">public</span> <span class="nc">List</span><span class="o">&lt;</span><span class="nc">Pokemon</span><span class="o">&gt;</span> <span class="nf">getPokemons</span><span class="o">()</span> <span class="o">{</span>
+	<span class="k">return</span> <span class="n">pokemonRepo</span><span class="o">.</span><span class="na">findAll</span><span class="o">();</span>
+<span class="o">}</span>
+<span class="nd">@GetMapping</span><span class="o">(</span><span class="s">"/{id}"</span><span class="o">)</span>
+<span class="kd">public</span> <span class="nc">Pokemon</span> <span class="nf">getPokemon</span><span class="o">(</span><span class="nd">@PathVariable</span> <span class="nc">Long</span> <span class="n">id</span><span class="o">)</span> <span class="o">{</span>
+	<span class="k">return</span> <span class="n">pokemonRepo</span><span class="o">.</span><span class="na">findById</span><span class="o">(</span><span class="n">id</span><span class="o">).</span><span class="na">orElseThrow</span><span class="o">(</span><span class="nl">RunTimeException:</span><span class="k">new</span><span class="o">);</span>
+<span class="o">}</span>
+</code></pre></div></div>
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">@GetMapping</code> with no parameters, it will consider the whole repository, but with parameter <code class="language-plaintext highlighter-rouge">/{id}</code> it will be automatically called as a GET request</li>
+  <li><code class="language-plaintext highlighter-rouge">@PathVariable</code> links with the <code class="language-plaintext highlighter-rouge">@GetMapping("/{id}")</code> since the request has given us an <code class="language-plaintext highlighter-rouge">id</code> we use this to index our repository
+    <h4 id="create">Create</h4>
+    <div class="language-java highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nd">@PostMapping</span>
+<span class="kd">public</span> <span class="nc">ResponseEntity</span> <span class="nf">createPokemon</span><span class="o">(</span><span class="nd">@RequestBody</span> <span class="nc">Pokemon</span> <span class="n">pokemon</span><span class="o">)</span> <span class="kd">throws</span> <span class="nc">URLSyntaxException</span> <span class="o">{</span>
+  <span class="nc">Pokemon</span> <span class="n">savedPokemon</span> <span class="o">=</span> <span class="n">pokemonRepo</span><span class="o">.</span><span class="na">save</span><span class="o">(</span><span class="nc">Pokemon</span><span class="o">);</span>
+  <span class="k">return</span> <span class="nc">ResponseEntity</span><span class="o">.</span><span class="na">created</span><span class="o">(</span><span class="k">new</span> <span class="no">URI</span><span class="o">(</span><span class="s">"/pokemon"</span> <span class="o">+</span> <span class="n">savedPokemon</span><span class="o">.</span><span class="na">getID</span><span class="o">())).</span><span class="na">body</span><span class="o">(</span><span class="n">savedPokemon</span><span class="o">);</span>
+<span class="o">}</span>
+</code></pre></div>    </div>
+  </li>
+  <li><code class="language-plaintext highlighter-rouge">@PostMapping</code> does a POST request and doesn’t require a URL like a GET request does</li>
+</ul>
+
+<p>When creating a new Pokemon, we must also create a new URL as each Pokemon will have its own unique ID which allows us to create a specific URL for them, to do this we create a new URI which is what URL’s comprise of</p>
+
+<p><code class="language-plaintext highlighter-rouge">ResponseEntity</code> represents the HTTP request that the requester expects from us, this is used when we want to send information to the frontend</p>
+<h4 id="update">Update</h4>
+<div class="language-java highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nd">@PostMapping</span><span class="o">(</span><span class="s">"/{id}"</span><span class="o">)</span>
+<span class="kd">public</span> <span class="nc">ResponseEntity</span> <span class="nf">updatePokemon</span><span class="o">(</span><span class="nd">@PathVariable</span> <span class="nc">Long</span> <span class="n">id</span><span class="o">,</span> <span class="nd">@RequestBody</span> <span class="nc">Pokemon</span> <span class="n">pokemon</span><span class="o">)</span> <span class="o">{</span>
+	<span class="nc">Pokemon</span> <span class="n">currentPokemon</span> <span class="o">=</span> <span class="n">pokemonRepo</span><span class="o">.</span><span class="na">findById</span><span class="o">(</span><span class="n">id</span><span class="o">).</span><span class="na">orElseThrow</span><span class="o">(</span><span class="nl">RuntimeException:</span><span class="o">:</span><span class="k">new</span><span class="o">);</span>
+	<span class="n">currentPokemon</span><span class="o">.</span><span class="na">setName</span><span class="o">(</span><span class="n">pokemon</span><span class="o">.</span><span class="na">getName</span><span class="o">());</span>
+	<span class="n">currentPokemon</span><span class="o">.</span><span class="na">setType</span><span class="o">(</span><span class="n">pokemon</span><span class="o">.</span><span class="na">getType</span><span class="o">());</span>
+	<span class="k">return</span> <span class="nc">ResponseEntity</span><span class="o">.</span><span class="na">ok</span><span class="o">(</span><span class="n">currentPokemon</span><span class="o">);</span>
+<span class="o">}</span>
+</code></pre></div></div>
+<p>Requires full information and cannot be partially completed, also uses <code class="language-plaintext highlighter-rouge">ResponseEntity</code> to send back to frontend</p>
+<h4 id="deletion">Deletion</h4>
+<div class="language-java highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nd">@DeleteMapping</span><span class="o">(</span><span class="s">"/{id}"</span><span class="o">)</span>
+<span class="kd">public</span> <span class="nc">ResponseEntity</span> <span class="nf">deletePokemon</span><span class="o">(</span><span class="nd">@PathVariable</span> <span class="nc">Long</span> <span class="n">id</span><span class="o">)</span> <span class="o">{</span>
+	<span class="n">pokemonRepo</span><span class="o">.</span><span class="na">deleteById</span><span class="o">(</span><span class="n">id</span><span class="o">);</span>
+	<span class="k">return</span> <span class="nc">ResponseEntity</span><span class="o">.</span><span class="na">ok</span><span class="o">().</span><span class="na">build</span><span class="o">();</span>
+<span class="o">}</span>
+</code></pre></div></div>
+<ul>
+  <li><code class="language-plaintext highlighter-rouge">@DeleteMapping</code> similar to <code class="language-plaintext highlighter-rouge">@GetMapping{"/{id}")</code> but delete instead rather then accessing our repository for retrieval
+    <h2 id="react">React</h2>
+  </li>
+</ul>]]></content><author><name></name></author><summary type="html"><![CDATA[Installation]]></summary></entry></feed>
