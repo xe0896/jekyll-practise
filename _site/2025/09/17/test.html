@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yes | xe</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+  <div class = "header">
+        <a href = "/">Home</a>
+        <a href = "/">Home</a>
+        <a href = "/">Home</a>
+    </div>
+  <main>
+    <article class="post">
+  <header>
+    <h1>Yes</h1>
+    <p class="post-meta">
+      September 17, 2025
+      
+      
+        • Tags:
+        
+      
+    </p>
+  </header>
+
+  <div class="content">
+    <p>Flexbox is a method provided by CSS to easily create layouts for stuff like navigation bars or text blocks, and all depends on our display being <code class="language-plaintext highlighter-rouge">display: flex</code>.</p>
+
+<p>Each element that has a display of <code class="language-plaintext highlighter-rouge">flex</code> will have a invisible axis, the main axis and the cross axis where the main axis is the x-axis and cross axis is the y-axis:
+![[Pasted image 20250917143737.png]]</p>
+
+<p>Our items will be along these axis and can be manipulated by using <code class="language-plaintext highlighter-rouge">justify-content</code> for the main axis and <code class="language-plaintext highlighter-rouge">align-items</code> for the cross axis:</p>
+
+<p><code class="language-plaintext highlighter-rouge">justify-content</code> has many values it can take:</p>
+
+<p>|     Attribute     |                                             Explaination                                             |
+| :—————: | :————————————————————————————————–: |
+|   <code class="language-plaintext highlighter-rouge">flex-start</code>    |                             Align items from the start of the main axis                              |
+|    <code class="language-plaintext highlighter-rouge">flex-end</code>     |                              Align items from the end of the main axis                               |
+|     <code class="language-plaintext highlighter-rouge">center</code>      |                              Align items on the center of the main axis                              |
+| <code class="language-plaintext highlighter-rouge">space-inbetween</code> | Distributes items evenly on the main axis, with the first item on the start and last item at the end |
+|  <code class="language-plaintext highlighter-rouge">space-around</code>   |                          Distributes items with even space in between them                           |
+|  <code class="language-plaintext highlighter-rouge">space-evenly</code>   |                         Distributes items with even space between each other                         |
+<code class="language-plaintext highlighter-rouge">align-items</code> has <em>some</em> values that <code class="language-plaintext highlighter-rouge">justify-content</code> can take, and the reason why it is only a few is because <code class="language-plaintext highlighter-rouge">align-items</code> is to align a single line of items and we can’t make them have a value like <code class="language-plaintext highlighter-rouge">space-inbetween</code> because they are a single group, it should not be used to distribute empty space, if we wanted to do that then we should use <code class="language-plaintext highlighter-rouge">align-content</code> instead where there will be multiple lines, we will focus on <code class="language-plaintext highlighter-rouge">align-items</code> first:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th style="text-align: center">Attribute</th>
+      <th style="text-align: center">Explaination</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">flex-start</code></td>
+      <td style="text-align: center">Align items from the start of the main axis</td>
+    </tr>
+    <tr>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">flex-end</code></td>
+      <td style="text-align: center">Align items from the end of the main axis</td>
+    </tr>
+    <tr>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">center</code></td>
+      <td style="text-align: center">Align items on the center of the main axis</td>
+    </tr>
+    <tr>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">space-inbetween</code></td>
+      <td style="text-align: center">Distributes items evenly on the main axis, with the first item on the start and last item at the end</td>
+    </tr>
+    <tr>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">space-around</code></td>
+      <td style="text-align: center">Distributes items with even space in between them</td>
+    </tr>
+    <tr>
+      <td style="text-align: center"><code class="language-plaintext highlighter-rouge">space-evenly</code></td>
+      <td style="text-align: center">Distributes items with even space between each other</td>
+    </tr>
+  </tbody>
+</table>
+
+
+  </div>
+</article>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 xe.</p>
+  </footer>
+</body>
+</html>
